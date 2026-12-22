@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="News Fatafat - देश, दुनिया, उत्तर प्रदेश, खेल और टेक्नोलॉजी की खबरें।">
+<title>News Fatafat | ताज़ा खबरें</title>
+<style>
+:root{--red:#d71920;--ink:#17202a;--muted:#667085;--line:#e7e9ee;--bg:#f5f6f8}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:inherit;text-decoration:none}.top{background:#17191e;color:#fff;font-size:13px;padding:7px 5%}.topin,.headin,.navin,.wrap{max-width:1180px;margin:auto}
+.head{background:#fff;border-bottom:1px solid var(--line)}.headin{display:flex;align-items:center;justify-content:space-between;padding:17px 5%;gap:20px}
+.brand{font-weight:900;font-size:30px;letter-spacing:-1px}.brand span{color:var(--red)}.tag{font-size:12px;color:var(--muted)}
+.search{display:flex;gap:6px}.search input{padding:10px 12px;border:1px solid var(--line);border-radius:6px;min-width:220px}.search button,.read{background:var(--red);color:#fff;border:0;padding:10px 15px;border-radius:6px;cursor:pointer;font-weight:bold}
+nav{background:var(--red);color:white}.navin{display:flex;gap:0;overflow:auto;padding:0 5%;white-space:nowrap}.navin a{padding:12px 15px;font-weight:bold;font-size:14px}.navin a:hover{background:#a91016}
+.wrap{padding:22px 5%}.breaking{background:#fff;border:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:11px 14px;margin-bottom:20px;border-radius:7px}.breaking b{background:var(--red);color:#fff;padding:5px 9px;border-radius:4px;font-size:12px;white-space:nowrap}
+.layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,1fr);gap:22px}.sectiontitle{font-size:21px;margin:0 0 13px;border-left:5px solid var(--red);padding-left:10px}
+.hero{background:#fff;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin-bottom:20px}.heroimg{height:270px;background:linear-gradient(135deg,#343b4a,#8b2530);display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;font-weight:bold;text-align:center;padding:20px}.heroText{padding:18px}.meta{font-size:12px;color:var(--muted);margin:6px 0}.hero h2{margin:4px 0 8px;font-size:25px;line-height:1.35}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card,.sidebox{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}.thumb{height:125px;background:#e9edf3;display:flex;align-items:center;justify-content:center;color:#7a8493;font-size:14px}.cardbody{padding:13px}.card h3{font-size:17px;margin:5px 0 7px;line-height:1.4}.card p{font-size:13px;color:var(--muted);margin:0 0 8px}.sidebox{padding:15px;margin-bottom:15px}.sidebox h3{margin:0 0 12px;border-bottom:2px solid var(--red);padding-bottom:8px}.sidebox a{display:block;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.sidebox a:last-child{border:0}
+footer{background:#17191e;color:#dce0e7;margin-top:30px;padding:28px 5%}.footin{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footin strong{font-size:22px;color:white}.notice{font-size:12px;color:#b8bfca;max-width:600px}
+.empty{display:none;color:var(--muted);padding:15px;background:#fff;border-radius:7px}
+@media(max-width:760px){.headin{align-items:flex-start;flex-direction:column}.search{width:100%}.search input{min-width:0;flex:1}.layout{grid-template-columns:1fr}.heroimg{height:190px}.hero h2{font-size:21px}.cards{gap:10px}.card h3{font-size:15px}.thumb{height:100px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="topin">विश्वसनीय जानकारी • तेज़ अपडेट • हिंदी समाचार</div></div>
+<header class="head"><div class="headin">
+  <div><a class="brand" href="#">NEWS <span>FATAFAT</span></a><div class="tag">हर खबर, सबसे पहले नहीं—सही और साफ़</div></div>
+  <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="खबर खोजें..." aria-label="खबर खोजें"><button>खोजें</button></form>
+</div></header>
+<nav><div class="navin">
+<a href="#" data-cat="सभी">होम</a><a href="#" data-cat="राष्ट्रीय">राष्ट्रीय</a><a href="#" data-cat="उत्तर प्रदेश">उत्तर प्रदेश</a><a href="#" data-cat="दुनिया">दुनिया</a><a href="#" data-cat="खेल">खेल</a><a href="#" data-cat="टेक्नोलॉजी">टेक्नोलॉजी</a><a href="#" data-cat="सरकारी योजना">सरकारी योजना</a><a href="#" data-cat="मनोरंजन">मनोरंजन</a>
+</div></nav>
+<main class="wrap">
+<div class="breaking"><b>अपडेट</b><span>News Fatafat पर आपका स्वागत है। यहां केवल जांची हुई और स्रोत सहित खबरें प्रकाशित करें।</span></div>
+<div class="layout">
+<section>
+<h2 class="sectiontitle">आज की प्रमुख खबरें</h2>
+<article class="hero searchable" data-cat="राष्ट्रीय">
+<div class="heroimg">NEWS FATAFAT<br>आपकी खबरों का मंच</div>
+<div class="heroText"><div class="meta">संपादकीय डेमो • वेबसाइट का परिचय</div><h2>News Fatafat पर पढ़ें देश-दुनिया की अहम खबरें</h2><p>यह आपकी वेबसाइट का शुरुआती नमूना है। प्रकाशित करने से पहले इस डेमो सामग्री को सत्यापित समाचार, तारीख और स्रोत से बदलें।</p></div>
+</article>
+<h2 class="sectiontitle">ताज़ा खबरें</h2>
+<div class="cards" id="cards">
+<article class="card searchable" data-cat="राष्ट्रीय"><div class="thumb">राष्ट्रीय समाचार</div><div class="cardbody"><div class="meta">राष्ट्रीय • डेमो पोस्ट</div><h3>राष्ट्रीय खबर यहां प्रकाशित करें</h3><p>खबर का संक्षिप्त विवरण यहां लिखें। आधिकारिक स्रोत का लिंक जरूर जोड़ें।</p></div></article>
+<article class="card searchable" data-cat="उत्तर प्रदेश"><div class="thumb">उत्तर प्रदेश</div><div class="cardbody"><div class="meta">उत्तर प्रदेश • डेमो पोस्ट</div><h3>उत्तर प्रदेश की खबर यहां प्रकाशित करें</h3><p>जिला, तारीख और संबंधित विभाग की पुष्टि के बाद ही जानकारी दें।</p></div></article>
+<article class="card searchable" data-cat="सरकारी योजना"><div class="thumb">सरकारी योजनाएं</div><div class="cardbody"><div class="meta">सरकारी योजना • डेमो पोस्ट</div><h3>योजना की जानकारी: पात्रता और आवेदन</h3><p>योजना की शर्तें, अंतिम तारीख और आधिकारिक आवेदन लिंक जांचकर लिखें।</p></div></article>
+<article class="card searchable" data-cat="खेल"><div class="thumb">खेल समाचार</div><div class="cardbody"><div class="meta">खेल • डेमो पोस्ट</div><h3>खेल जगत की अपडेट यहां प्रकाशित करें</h3><p>मैच या खिलाड़ी से जुड़ी खबर के लिए आधिकारिक आंकड़ों का हवाला दें।</p></div></article>
+<article class="card searchable" data-cat="दुनिया"><div class="thumb">दुनिया</div><div class="cardbody"><div class="meta">दुनिया • डेमो पोस्ट</div><h3>दुनिया की प्रमुख खबर यहां प्रकाशित करें</h3><p>अंतरराष्ट्रीय खबर में विश्वसनीय समाचार स्रोत और समय स्पष्ट रखें।</p></div></article>
+<article class="card searchable" data-cat="टेक्नोलॉजी"><div class="thumb">टेक्नोलॉजी</div><div class="cardbody"><div class="meta">टेक्नोलॉजी • डेमो पोस्ट</div><h3>टेक्नोलॉजी की नई जानकारी यहां लिखें</h3><p>नए उत्पाद या अपडेट के दावों को कंपनी की आधिकारिक घोषणा से जांचें।</p></div></article>
+</div>
+<div class="empty" id="empty">इस खोज या कैटेगरी में कोई पोस्ट नहीं मिली।</div>
+</section>
+<aside>
+<div class="sidebox"><h3>लोकप्रिय कैटेगरी</h3><a href="#" data-cat="राष्ट्रीय">राष्ट्रीय समाचार</a><a href="#" data-cat="उत्तर प्रदेश">उत्तर प्रदेश समाचार</a><a href="#" data-cat="सरकारी योजना">सरकारी योजनाएं</a><a href="#" data-cat="खेल">खेल</a><a href="#" data-cat="टेक्नोलॉजी">टेक्नोलॉजी</a></div>
+<div class="sidebox"><h3>ज़रूरी सूचना</h3><p style="font-size:13px;color:#667085;margin:0">यह शुरुआती डेमो वेबसाइट है। यहां अभी लाइव समाचार या स्वतः अपडेट नहीं होते। हर खबर को प्रकाशित करने से पहले स्वतंत्र रूप से सत्यापित करें।</p></div>
+<div class="sidebox"><h3>संपर्क</h3><p style="font-size:13px;color:#667085">ईमेल: अपना आधिकारिक ईमेल यहां जोड़ें।</p></div>
+</aside>
+</div>
+</main>
+<footer><div class="footin"><div><strong>NEWS FATAFAT</strong><div>तेज़, साफ़ और जिम्मेदार हिंदी पत्रकारिता।</div></div><div class="notice">अस्वीकरण: यह डेमो टेम्पलेट है। खबरों की सत्यता, कॉपीराइट, स्रोत और प्रकाशन की जिम्मेदारी वेबसाइट संचालक की होगी। किसी अन्य वेबसाइट की खबर या फोटो बिना अनुमति कॉपी न करें।</div></div></footer>
+<script>
+let activeCategory='सभी';
+const items=[...document.querySelectorAll('.searchable')];
+const searchInput=document.getElementById('searchInput');
+function filter(){
+ const q=searchInput.value.trim().toLocaleLowerCase('hi');
+ let shown=0;
+ items.forEach(el=>{
+  const okCat=activeCategory==='सभी'||el.dataset.cat===activeCategory;
+  const okText=el.innerText.toLocaleLowerCase('hi').includes(q);
+  el.style.display=okCat&&okText?'':'none';
+  if(okCat&&okText)shown++;
+ });
+ document.getElementById('empty').style.display=shown?'none':'block';
+}
+document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();filter()});
+searchInput.addEventListener('input',filter);
+document.querySelectorAll('[data-cat]').forEach(a=>a.addEventListener('click',e=>{
+ e.preventDefault();activeCategory=a.dataset.cat;filter();window.scrollTo({top:0,behavior:'smooth'});
+}));
+</script>
+</body></html>
